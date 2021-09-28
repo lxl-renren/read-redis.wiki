@@ -16,10 +16,10 @@
 
 ## AOF
 ### 配置
-> appendonly yes #打开aof
-> #appendfsync always  #每次写入都进行fsync
-> appendfsync everysec。 #每秒进行一次fsync
-> #appendfsync no。 #不显式的调用fsync, 由操作系统决定何时写入磁盘
+> * appendonly yes #打开aof
+> * #appendfsync always  #每次写入都进行fsync
+> * appendfsync everysec。 #每秒进行一次fsync
+> * #appendfsync no。 #不显式的调用fsync, 由操作系统决定何时写入磁盘
 ### fsync与flush的区别
 https://stackoverflow.com/questions/2340610/difference-between-fflush-and-fsync
 file buffer -> flush -> os buffer -> fsync -> disk
