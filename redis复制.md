@@ -1,4 +1,6 @@
 ## 全同步
+![全同步校验](https://static.yximgs.com/udata/pkg/EE-KSTACK/65afbe820e0505bd6206558d04ea0da0.png)
+
 * 从节点执行 replicaof {masterHost} {masterPort} 命令后，从节点除了做一些前置检查和前置清理工作外，就只是简单的将 {masterHost} 和 {masterPort} 保存在自身内存中，并不会马上与主节点建连。这个保证多个从节点只生成一份RDB
 * 从节点定时任务发现配置了主节点并且和主节点未建立连接时，从节点向主节点发送 SYNC 命令；SYNC 命令用来初始化从节点和主节点的复制关系
 * 主节点接收到 SYNC 命令后，执行 BGSAVE 命令，在后台生成一份 RDB 文件；并使用一段缓冲区，保存从现在开始所有的写命令
