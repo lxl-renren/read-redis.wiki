@@ -8,6 +8,7 @@
 ### 可以出现的问题：
 * 缓冲区溢出： 配置 client-output-buffer-limit。 如`client-output-buffer-limit replica 256m 64m 60` 表示 超过256m就关闭客户端连接 或 连续60s使用超过64m也关闭客户端
 * 从节点接收主节点的rdb流时间太长： 需要根据网络情况和同步数据的大小调整repl-timeout， 默认60s
+* 无盘化复制
 
 ## 命令传播
 异步复制
