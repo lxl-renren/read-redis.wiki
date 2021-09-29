@@ -16,7 +16,7 @@ repl-disable-tcp-nodelay：  no-主节点将会组装合并为较小的TCP包，
 
 ## 部分同步
 backlog： 复制积压缓冲区
-![决定采用全同步还是部分同步](https://static.yximgs.com/udata/pkg/EE-KSTACK/b4d6925f552e80f05810b6689048a5ef.png）
+![决策使用全同步还是部分同步](https://static.yximgs.com/udata/pkg/EE-KSTACK/b4d6925f552e80f05810b6689048a5ef.png)
 ![部分同步](https://static.yximgs.com/udata/pkg/EE-KSTACK/d0de7da6d2f8e16705be89c896577e67.png)
 
 
