@@ -15,7 +15,8 @@
 repl-disable-tcp-nodelay：  no-主节点将会组装合并为较小的TCP包，一起发送到从节点，减少带宽消耗；yes-主节点的写命令无论大小，都会及时发送到从节点，这样，会增加带宽消耗
 
 ## 部分同步
-backlog
+backlog： 复制积压缓冲区
+![决定采用全同步还是部分同步](https://static.yximgs.com/udata/pkg/EE-KSTACK/b4d6925f552e80f05810b6689048a5ef.png）
 ![部分同步](https://static.yximgs.com/udata/pkg/EE-KSTACK/d0de7da6d2f8e16705be89c896577e67.png)
 
 
