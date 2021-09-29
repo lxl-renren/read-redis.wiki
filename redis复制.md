@@ -15,7 +15,10 @@
 
 ## 命令传播
 异步复制
+![异步复制](https://static.yximgs.com/udata/pkg/EE-KSTACK/f8afa285e18ad1c77b55333ebf699a8f.png)
 repl-disable-tcp-nodelay：  no-主节点将会组装合并为较小的TCP包，一起发送到从节点，减少带宽消耗；yes-主节点的写命令无论大小，都会及时发送到从节点，这样，会增加带宽消耗
+从节点每秒向主节点发送命令 REPLCONF ACK ，上报自己的复制偏移量
+在主节点为视角下，可以查看从节点的复制偏移量
 
 ## 部分同步
 * backlog： 复制积压缓冲区
