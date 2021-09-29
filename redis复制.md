@@ -16,6 +16,7 @@ repl-disable-tcp-nodelay：  no-主节点将会组装合并为较小的TCP包，
 
 ## 部分同步
 backlog： 复制积压缓冲区
+runId: 每个 Redis 节点启动后，都会随机分配一个40位的十六进制的运行 ID，用来唯一识别 Redis 节点
 ![决策使用全同步还是部分同步](https://static.yximgs.com/udata/pkg/EE-KSTACK/b4d6925f552e80f05810b6689048a5ef.png)
 ![部分同步](https://static.yximgs.com/udata/pkg/EE-KSTACK/d0de7da6d2f8e16705be89c896577e67.png)
 
