@@ -9,3 +9,7 @@ http://www.cnhalo.net/2016/06/13/memory-optimize/
 ![22](https://lishiwen4.github.io/images/linux/memory-location1.png)
 
 (https://lishiwen4.github.io/linux/linux-process-memory-location)
+
+
+
+Address Space Layout Randomization
