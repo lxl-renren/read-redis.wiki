@@ -13,3 +13,6 @@ http://www.cnhalo.net/2016/06/13/memory-optimize/
 
 
 Address Space Layout Randomization
+
+
+通过cat /proc/<pid>/maps的方式查看进程映射的内存区域
